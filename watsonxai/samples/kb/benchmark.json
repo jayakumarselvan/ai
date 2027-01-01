@@ -1,0 +1,62 @@
+[
+  {
+    "question": "How many days of paid vacation does a full-time employee get per year?",
+    "correct_answer": "22 days of paid vacation per year.",
+    "correct_answer_document_ids": ["employee-handbook.md"]
+  },
+  {
+    "question": "How many days of vacation can be carried over, and when do they expire?",
+    "correct_answer": "Up to 5 unused vacation days can be carried over, and they expire on March 31 of the following year.",
+    "correct_answer_document_ids": ["employee-handbook.md"]
+  },
+  {
+    "question": "When is a doctor's note required for sick leave?",
+    "correct_answer": "A doctor's note is required only after 3 consecutive sick days.",
+    "correct_answer_document_ids": ["employee-handbook.md"]
+  },
+  {
+    "question": "How much is the yearly learning budget per employee?",
+    "correct_answer": "Each employee has a learning budget of 1,500 US dollars per calendar year, and it does not roll over.",
+    "correct_answer_document_ids": ["employee-handbook.md"]
+  },
+  {
+    "question": "How much does the Summit 2 tent weigh and what does it cost?",
+    "correct_answer": "The Summit 2 weighs 1.9 kg and costs 349 US dollars.",
+    "correct_answer_document_ids": ["product-faq.md"]
+  },
+  {
+    "question": "How long does the Ember stove take to boil one litre of water?",
+    "correct_answer": "The Ember boils one litre of water in 3.5 minutes.",
+    "correct_answer_document_ids": ["product-faq.md"]
+  },
+  {
+    "question": "Within how many days can an unused product be returned for a full refund?",
+    "correct_answer": "Unused products can be returned within 60 days of delivery for a full refund.",
+    "correct_answer_document_ids": ["product-faq.md"]
+  },
+  {
+    "question": "What is the flat fee to repair a tent or a backpack?",
+    "correct_answer": "The repair fee is a flat 25 US dollars per item, plus shipping.",
+    "correct_answer_document_ids": ["product-faq.md"]
+  },
+  {
+    "question": "What is the minimum password length and how often do passwords expire?",
+    "correct_answer": "Passwords must be at least 14 characters long and expire every 180 days.",
+    "correct_answer_document_ids": ["it-security-policy.md"]
+  },
+  {
+    "question": "Which multi-factor authentication methods are approved?",
+    "correct_answer": "The Northwind Authenticator app and hardware security keys are approved. Text message codes are not allowed.",
+    "correct_answer_document_ids": ["it-security-policy.md"]
+  },
+  {
+    "question": "Within what time must a suspected security incident be reported, and how?",
+    "correct_answer": "It must be reported within 1 hour, by emailing the security team or calling the 24-hour security hotline at extension 5100.",
+    "correct_answer_document_ids": ["it-security-policy.md"]
+  },
+  {
+    "question": "How long may customer data be kept after the last purchase?",
+    "correct_answer": "Customer data may be kept for at most 24 months after the last purchase, and then it must be deleted.",
+    "correct_answer_document_ids": ["it-security-policy.md"]
+  }
+]
